@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Profile Card | barmajli</title>
+    <!-- style css -->
+    <link rel="stylesheet" href="style.css" />
+    <!-- google icons -->
+    <link
+      href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:FILL@1"
+    />
+    <link
+      href="https://fonts.googleapis.com/icon?family=Material+Icons"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <div class="profile">
+        <div class="avatar">
+          <img src="avatar.jpg" alt="" />
+        </div>
+        <div class="info">
+          <div class="name">
+            <h1>Sataya <i class="material-icons-outlined">verified</i></h1>
+            <span>
+              <i class="material-icons-outlined">favorite_border</i>
+            </span>
+          </div>
+          
+          <p>Co-Founder Barmajli & Goko</p>
+          <div class="rating">
+            <i class="material-symbols-outlined">kid_star</i> 5 (35)
+          </div>
+        </div>
+      </div>
+
+      <div class="contact">
+        <a href="#" class="active"><i class="material-icons-outlined">videocam</i></a>
+        <a href="#"><i class="material-icons-outlined">call</i></a>
+        <a href="#"><i class="material-icons-outlined">chat</i></a>
+        <a href="#"><i class="material-icons-outlined">forum</i></a>
+        <a href="#"><i class="material-icons-outlined">paid</i></a>
+      </div>
+    </div>
+
+    <script>
+      const icon = document.querySelectorAll(".contact a");
+      icon.forEach((item) => {
+        item.addEventListener("click", () => {
+          icon.forEach((item) => {
+            item.classList.remove("active");
+          });
+          item.classList.add("active");
+        });
+      });
+    </script>
+  </body>
+</html>
